@@ -1,0 +1,1 @@
+less /var/log/emf_backup/emf_20150617.log
