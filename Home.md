@@ -5,7 +5,9 @@ Welcome to the emf wiki!
 Backup Notes:
 
 Backup DB (minus emissions schema) on a daily basis
+
 Backup changed datasets/qa steps from that day during that nightly backup
+
 Weekly process will tar backups to ASM
 
 
