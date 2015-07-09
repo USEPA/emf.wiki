@@ -3,6 +3,13 @@ Welcome to the emf wiki!
 
 
 Backup Notes:
+
+Backup DB (minus emissions schema) on a daily basis
+Backup changed datasets/qa steps from that day during that nightly backup
+Weekly process will tar backups to ASM
+
+
+
 From Brad Viviano (need to format this...)
 
 I will, I just didn't want to interfere with what you where doing.  At some point we'll have to schedule the initial full backup of all the Emissions data (set the start date to be 1900-01-01 or something and let it run).  I've gotten the non emissions backup running.  The script also now creates a file /usr/pgsql/emf-backup_lastrun.txt which holds the time stamp of the last time the backup ran successfully, if you don't specify a date on the command line with "-s", it will read that file and use that time/date for the emissions SQL query.  This way we can schedule it out of cron and it'll backup every change since the last time it ran successfully.  The time stamp has resolution to the second, so would let us schedule backups during the day if you needed/wanted (backup at noon let's say, so it would then update /backups/EMF with anything that had changed in the morning).
