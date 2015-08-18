@@ -146,7 +146,7 @@ public.clean_temporal_allocation_xref
 - called by:
   - TemporalAllocationTask.java
 
-public.concatenate_with_ampersand
+public.concatenate_with_ampersand [AGGREGATE]
 - defined in deploy/db/cost/functions/utility.sql
 - calls:
   - public.join_with_ampersand
@@ -419,6 +419,11 @@ public.join_with_ampersand
 - called by:
   - public.concatenate_with_ampersand
 
+public.multiply
+- defined in deploy/db/cost/functions/utility.sql
+- called by:
+  - public.times
+
 public.narrow_in_on_least_cost_target
 - defined in deploy/db/cost/functions/narrow_in_on_least_cost_target.sql
 - calls:
@@ -623,7 +628,7 @@ public.run_temporal_allocation_to_month
 - called by:
   - TemporalAllocationTask.java
 
-public.times
+public.times [AGGREGATE]
 - defined in deploy/db/cost/functions/utility.sql
 - calls:
   - public.multiply
