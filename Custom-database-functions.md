@@ -390,7 +390,6 @@ public.get_strategy_costs
 - called by:
   - public.run_annotate_inventory
   - public.run_apply_measures_in_series_strategy
-  - public.run_multi_pollutant_max_emis_red_strategy_finalize
   - public.run_project_future_year_inventory
 
 public.get_uncontrolled_ann_emis_expression
