@@ -351,6 +351,13 @@ public.get_days_in_year
   - public.run_multi_pollutant_max_emis_red_strategy
   - public.get_cost_expressions
 
+public.get_default_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
 public.get_emis_reduction_expression (2 versions)
 - defined in deploy/db/cost/functions/get_emis_reduction_expression.sql
 - calls:
@@ -385,12 +392,76 @@ public.get_stkflow_expression
   - public.get_ceff_equation_expression
   - public.get_cost_expressions
 
-public.get_strategy_costs
-- defined in deploy/db/cost/functions/???
+public.get_strategy_costs (3 versions)
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- version 1 calls:
+  - public.convert_design_capacity_to_mw
+  - public.get_type1_equation_costs
+  - public.get_type2_equation_costs
+  - public.get_type7_equation_costs
+  - public.get_type8_equation_costs
+  - public.get_type9_equation_costs
+  - public.get_type11_equation_costs
+  - public.get_default_costs
+- version 2 adds annual_avg_hours_per_year argument, variable and fixed O&M output
+  - public.convert_design_capacity_to_mw
+  - public.get_type3_equation_costs
+  - public.get_type4_equation_costs
+  - public.get_type5_equation_costs
+  - public.get_type6_equation_costs
+  - public.get_type10_equation_costs
+  - public.get_strategy_costs (version 1)
+  - public.get_default_costs
+- version 3 adds stack_temperature argument to version 2
+  - public.get_type12_equation_costs
+  - public.get_strategy_costs (version 2)
+  - public.get_default_costs
 - called by:
-  - public.run_annotate_inventory
-  - public.run_apply_measures_in_series_strategy
-  - public.run_project_future_year_inventory
+  - public.run_annotate_inventory (version 1)
+  - public.run_apply_measures_in_series_strategy (version 1)
+  - public.run_project_future_year_inventory (version 1)
+
+public.get_type1_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
+public.get_type2_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
+public.get_type7_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
+public.get_type8_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
+public.get_type9_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
+
+public.get_type11_equation_costs
+- defined in deploy/db/cost/functions/cost_equations_old_approach.sql
+- calls:
+  - public.calculate_capital_recovery_factor
+- called by:
+  - public.get_strategy_costs
 
 public.get_uncontrolled_ann_emis_expression
 - defined in deploy/db/cost/functions/get_uncontrolled_ann_emis_expression.sql
