@@ -290,7 +290,7 @@ public.get_convert_design_capacity_expression (2 versions)
 - called by:
   - public.get_cost_expressions
 
-public.get_cost_expressions (2 versions)
+public.get_cost_expressions
 - defined in deploy/db/cost/functions/cost_equations_v2.sql
 - calls:
   - public.get_stkflow_expression
