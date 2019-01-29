@@ -72,3 +72,23 @@ sudo systemctl start tomcat
 cd state_install/EMF_Client
 ./EMFClient.sh
 ```
+
+## Running the EMF Client on other machines
+
+The EMF Client is a Java program that can be run on Windows, macOS, or Linux. Java 8 must be installed on any computer that will run the EMF Client. To install the client, copy the `state_install/EMF_Client` directory to the computer.
+
+On Windows, edit the file `EMFClient.bat` and update the following lines to match where the EMF Client is located (`EMF_HOME`) and the path to where Java is installed (`JAVA_EXE`). For the `TOMCAT_SERVER` setting, replace `localhost` with the IP address of the Linux machine running the EMF Server. 
+
+```
+set EMF_HOME="C:\Users\Public\EMF"
+
+set JAVA_EXE=C:\Program Files\Java\jre1.8.0_161\bin\java
+
+set TOMCAT_SERVER=http://localhost:8080
+```
+
+On Linux or macOS, edit the file `EMFClient.sh` and update the `TOMCAT_SERVER` setting with the IP address of the Linux machine running the EMF Server.
+
+```
+export TOMCAT_SERVER=http://localhost:8080
+```
