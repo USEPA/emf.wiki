@@ -1,4 +1,3 @@
-# Installing the EMF on Linux
 The following instructions are for CentOS 7. For other Linux distributions, you'll need to use the appropriate package manager commands (yum, dnf, apt).
 
 ## Install required packages
@@ -66,4 +65,10 @@ sudo systemctl stop tomcat
 sudo cp state_install/EMF_Server/emf_v3.2.war /opt/tomcat/webapps/emf.war
 sudo cp state_install/postgresql/postgresql-9.4-1201.jdbc41.jar /opt/tomcat/lib
 sudo systemctl start tomcat
+```
+
+## Launch the EMF Client
+```
+cd state_install/EMF_Client
+./EMFClient.sh
 ```
