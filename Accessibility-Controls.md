@@ -1,0 +1,30 @@
+## Main Menus
+
+Access the main menus using the Alt key plus the underlined letter.
+
+* File: Alt+F
+* Manage: Alt+M
+* Window: Alt+W
+* Tools: Alt+T
+* Help: Alt+H
+
+Within a menu, use the Up and Down arrow keys to move up and down the list. Hit Enter or Space to open the selected item. When a menu is opened, use the Left and Right arrow keys to switch between menus. Hit Esc to close the menu without selecting anything.
+
+## Window Navigation
+
+Within a window, use the Tab key to cycle through the various buttons and fields. Shift+Tab reverses the order that the buttons and fields are traversed. For text areas where pressing Tab enters the tab character, use Ctrl+Tab to switch to the next element.
+
+### Buttons
+To activate the currently selected button, hit Space. Buttons with underlined letters can be directly activated using Alt+[letter]. For instance, in many windows, Alt+L will activate the Close button.
+
+### Pull-down menus
+To see the list of options for a pull-down menu, use the Down arrow key to open up the list, then use the Up and Down arrow keys to scroll through the list. Hit the Enter key or Spacebar to select the highlighted item.
+
+### Checkboxes
+Use the Spacebar to check or uncheck the selected checkbox.
+
+### Tables
+Use the arrow keys to move between rows and columns in the table. Check or uncheck checkboxes with Space. To exit the table and select the next UI element, hit Ctrl+Tab.
+
+### Tabs
+To switch between tabs, use the Left and Right arrow keys when a tab is selected.
