@@ -45,3 +45,6 @@ Ctrl+F4
 
 ### Minimize the window
 Ctrl+F9. To re-open the window, use the Window menu (Alt+W) and select the window.
+
+### Maximize the window
+Ctrl+F10
