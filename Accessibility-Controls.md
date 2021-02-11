@@ -28,3 +28,20 @@ Use the arrow keys to move between rows and columns in the table. Check or unche
 
 ### Tabs
 To switch between tabs, use the Left and Right arrow keys when a tab is selected.
+
+### Tooltips
+Press Ctrl+F1 to bring up the tooltip for a control. Press Esc to hide the tooltip.
+
+## Window Controls
+
+### Moving the window
+Press Ctrl+F7, then use the arrow keys to move the window.
+
+### Resizing the window
+Press Ctrl+F8, then use the arrow keys to make the window larger. Hold down the Shift key, then use the arrow keys to make the window smaller.
+
+### Close the window
+Ctrl+F4
+
+### Minimize the window
+Ctrl+F9. To re-open the window, use the Window menu (Alt+W) and select the window.
