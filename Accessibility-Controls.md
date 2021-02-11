@@ -24,7 +24,7 @@ To see the list of options for a pull-down menu, use the Down arrow key to open 
 Use the Spacebar to check or uncheck the selected checkbox.
 
 ### Tables
-Use the arrow keys to move between rows and columns in the table. The Home and End keys jump to the first and last column in the current row. Ctrl+Home and Ctrl+End jump to the first and last row of the current column. Check or uncheck checkboxes with Space. To exit the table and select the next UI element, hit Ctrl+Tab.
+Use the arrow keys to move between rows and columns in the table. The Home and End keys jump to the first and last column in the current row. Ctrl+Home and Ctrl+End jump to the first and last row of the current column. PgUp and PgDn move up and down the rows in chunks; Ctrl+PgUp and Ctrl+PgDn move left and right in chunks. Check or uncheck checkboxes with Space. To exit the table and select the next UI element, hit Ctrl+Tab.
 
 ### Tabs
 To switch between tabs, use the Left and Right arrow keys when a tab is selected.
