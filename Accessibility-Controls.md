@@ -3,7 +3,7 @@
 Access the main menus using the Alt key plus the underlined letter.
 
 * File: Alt+F
-* Manage: Alt+M
+* Manage: Alt+G
 * Window: Alt+W
 * Tools: Alt+T
 * Help: Alt+H
