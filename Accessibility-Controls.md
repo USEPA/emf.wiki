@@ -1,3 +1,9 @@
+## Enable the Java Access Bridge
+
+Before launching the EMF Client Installer or the EMF Client, the Java Access Bridge needs to be enabled for Windows.
+
+Open the Control Panel and click on the option labeled Ease of Access. Select "Optimize visual display". Scroll to the bottom of the screen and find the checkbox Enable Java Access Bridge. Check the box and hit OK.
+
 ## Main Menus
 
 Access the main menus using the Alt key plus the underlined letter.
