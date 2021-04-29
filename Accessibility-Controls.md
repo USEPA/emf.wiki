@@ -54,3 +54,13 @@ Ctrl+F9. To re-open the window, use the Window menu (Alt+W) and select the windo
 
 ### Maximize the window
 Ctrl+F10
+
+## Other
+
+### Auto-fill username and password
+To avoid having to enter a username and password each time the EMF Client is launched, the credentials can be added to the EMFPrefs.txt file, located in the C:\Users\username\ directory. Edit the file and add entries like:
+
+```
+user.name=username
+user.password=password
+```
