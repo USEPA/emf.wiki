@@ -57,10 +57,9 @@ Ctrl+F10
 
 ## Other
 
-### Auto-fill username and password
-To avoid having to enter a username and password each time the EMF Client is launched, the credentials can be added to the EMFPrefs.txt file, located in the C:\Users\username\ directory. Edit the file and add entries like:
+### Auto-fill username
+To avoid having to enter the EMF login username each time the EMF Client is launched, the username can be added to the EMFPrefs.txt file, located in the C:\Users\username\ directory. Edit the file and add an entry like:
 
 ```
 user.name=username
-user.password=password
 ```
