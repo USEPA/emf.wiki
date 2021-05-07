@@ -1,4 +1,14 @@
-## Enable the Java Access Bridge
+## Introduction
+
+The EMF Client is a graphical desktop application written in Java. This document focuses on accessibility options when running the EMF Client on Windows 10. The EMF Client aims to be usable solely with a keyboard (no mouse required) or using a screen reader.
+
+For more information about the EMF, please see the [EMF User's Guide](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/).
+
+## Screen Readers
+
+The EMF Client has been tested with the screen readers [JAWS®](https://www.freedomscientific.com/products/software/jaws/) and [NVDA](https://www.nvaccess.org/download/). The Java Access Bridge is required for the EMF Client software to work with screen readers.
+
+### Enabling the Java Access Bridge
 
 Before launching the EMF Client Installer or the EMF Client, the Java Access Bridge needs to be enabled for Windows.
 
@@ -9,7 +19,7 @@ Open the Control Panel and click on the option labeled Ease of Access. Select "O
 Access the main menus using the Alt key plus the underlined letter.
 
 * File: Alt+F
-* Manage: Alt+G
+* Manage: Alt+M
 * Window: Alt+W
 * Tools: Alt+T
 * Help: Alt+H
