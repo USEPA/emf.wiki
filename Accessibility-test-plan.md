@@ -1,10 +1,18 @@
-## Overview of EMF Core Functions
+## Getting Started
 
-- Manage Datasets: view and edit dataset metadata and data
-- Manage Dataset Types: view dataset types
-- Manage Sectors: view and edit dataset sectors
-- Manage My Profile: update your contact information or change your password
-- Import Datasets: create new datasets by importing files
+The EMF Client is a graphical desktop application written in Java. For testing, the EMF Client should be installed and run on Windows 10. Here are the steps to getting the EMF Client program installed:
+
+1) When running the EMF Client, you must be connected to EPA's network, so that the EMF Client can communicate with an EPA-hosted server.
+2) Make sure Java 8 or higher is installed. If you're not sure if Java is installed on your computer or what version you have, follow [these instructions](https://www.java.com/en/download/help/version_manual.html) to locate the Java Control Panel. If you need to install Java, download it from https://java.com/en/download/windows_offline.jsp and follow the instructions in the installer program. You will need Administrator privileges to install Java.
+3) If you're using a screen reader (JAWS or NVDA), the Java Access Bridge must be enabled in Windows. Open the Control Panel (not Settings) and click on the option labeled Ease of Access. Select "Optimize visual display". Scroll to the bottom of the screen and find the checkbox Enable Java Access Bridge. Check the box and hit OK.
+4) Follow the [installation instructions for EPA users](https://cmascenter.org/emf/install/).
+5) After launching the EMF Client, you'll need to register as a new user. For more information on this process, see [Section 2.3](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#register-as-a-new-user-and-log-in) of the EMF User's Guide.
+
+## Reference Pages
+
+- [EMF Client Installation Instructions](https://cmascenter.org/emf/install/)
+- [EMF Accessibility Controls](https://github.com/USEPA-OAQPS/emf/wiki/EMF-Accessibility-Controls): lists keyboard navigation controls for the EMF Client
+- [EMF User's Guide](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/)
 
 ## Background
 
@@ -29,6 +37,20 @@ onroad | Vehicles driving on roads
 ptegu | Electric generating units (EGUs)
 
 Part of a dataset's metadata is the sector.
+
+### What are some key interface concepts in the EMF Client?
+
+- Viewing items vs. editing items. See [Section 2.6.1](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#viewing-vs.editing)
+- The Sort-Filter-Select Table. This is a special table used throughout the EMF Client when displaying lists of data that allows sorting, filtering, and selection. See [Section 2.6.6](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:sfs_table_section)
+- The Status Window. This is a permanent window in the EMF Client that shows status updates for various tasks. See [Section 2.6.5](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:status_window_section)
+
+## Overview of EMF Core Functions
+
+- Manage Datasets: view and edit dataset metadata and data (more info in [Section 3.3](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#the-dataset-manager) of the EMF User's Guide)
+- Manage Dataset Types: view dataset types (more info in [Section 3.2](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:dataset_types_section))
+- Manage Sectors: view and edit dataset sectors
+- Manage My Profile: update your contact information or change your password (more info in [Section 2.4](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#update-your-profile))
+- Import Datasets: create new datasets by importing files (more info in [Section 3.9](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:importing_datasets_section))
 
 ## EMF Client Startup
 
