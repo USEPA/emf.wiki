@@ -1,3 +1,16 @@
+## Table of Contents
+
+- [Getting Started](#getting-started)
+- [Reference Pages](#reference-pages)
+- [Background](#background)
+- [Overview of EMF Core Functions and Accessibility Goals](#overview-of-emf-core-functions-and-accessibility-goals)
+- [EMF Client Startup](#emf-client-startup)
+- [Manage Datasets](#manage-datasets)
+- [Manage Dataset Types](#manage-dataset-types)
+- [Manage Sectors](#manage-sectors)
+- [Manage My Profile](#manage-my-profile)
+- [Admin Options](#admin-options)
+
 ## Getting Started
 
 The EMF Client is a graphical desktop application written in Java. For testing, the EMF Client should be installed and run on Windows 10. Here are the steps to getting the EMF Client program installed:
@@ -44,13 +57,15 @@ Part of a dataset's metadata is the sector.
 - The Sort-Filter-Select Table. This is a special table used throughout the EMF Client when displaying lists of data that allows sorting, filtering, and selection. See [Section 2.6.6](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:sfs_table_section)
 - The Status Window. This is a permanent window in the EMF Client that shows status updates for various tasks. See [Section 2.6.5](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:status_window_section)
 
-## Overview of EMF Core Functions
+## Overview of EMF Core Functions and Accessibility Goals
 
 - Manage Datasets: view and edit dataset metadata and data (more info in [Section 3.3](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#the-dataset-manager) of the EMF User's Guide)
 - Manage Dataset Types: view dataset types (more info in [Section 3.2](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:dataset_types_section))
 - Manage Sectors: view and edit dataset sectors
 - Manage My Profile: update your contact information or change your password (more info in [Section 2.4](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#update-your-profile))
 - Import Datasets: create new datasets by importing files (more info in [Section 3.9](https://cmascenter.org/cost/documentation/3.7/EMF%20User's%20Guide/#sec:importing_datasets_section))
+
+The core functions of the EMF Client (listed above) should be usable solely with a keyboard (no mouse required) or using a screen reader. The EMF Client program doesn't play any sounds, display images (other than icons), or display animations.
 
 ## EMF Client Startup
 
