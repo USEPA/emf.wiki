@@ -73,11 +73,11 @@ TODO: list what should initially be read by the screen reader to help in trouble
 
 ## Manage Datasets
 
-The Dataset Manager window opens automatically when the EMF is launched and has initial focus. Otherwise, open the Manage menu (Alt+M), then select Datasets. Use the pull-down menu labeled "Show Datasets of Type" to select the dataset type "Flat File 2010 Nonpoint".
+The Dataset Manager window opens automatically when the EMF is launched and has initial focus. Otherwise, open the Manage menu (Alt+M), then select Datasets.
 
-TODO: identify a dataset to use for testing
+For this testing, we recommend viewing the dataset named "2011NEIv1_rwc_nonpoint_20130726". To find this dataset quickly, locate the text field labeled "Name Contains" and type in "2011NEIv1_rwc". Then use the pull-down menu labeled "Show Datasets of Type" to select All. The list of matching datasets will refresh and should show one dataset. Check the checkbox in the Select column to select the dataset for further actions.
 
-TODO: view dataset, review the 8 tabs of the Dataset Properties View window
+Use the View button to open the Dataset Properties View window, which displays metadata about the dataset.
 
 ## Manage Dataset Types
 
