@@ -94,3 +94,15 @@ From the Manage menu (Alt+M), select Sectors to open the Sector Manager window. 
 From the Manage menu (Alt+M), select My Profile to open the Edit User window with your user information loaded.
 
 ## Admin Options
+
+There are a few functions in EMF Core that only users with admin privileges can do.
+
+Admins can remove datasets (Dataset Manager > Remove) that they are not the owner of. There's no difference in program behavior for an admin removing a dataset vs. a non-admin user removing a dataset that they own.
+
+When editing a dataset's properties, on the Summary tab an admin can type in a name for a new project. Non-admin users only select from the list of already defined projects.
+
+Admins can edit the metadata for any dataset version (Edit Data > Edit Version) while non-admins can only edit versions that they created.
+
+In the Dataset Type manager, admins can create new dataset types, edit existing types, or remove a dataset type. Non-admins can only view existing dataset types.
+
+When editing their user profile (Manage > My Profile), the Is Admin? checkbox is active for admin users.
