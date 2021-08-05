@@ -19,7 +19,7 @@ The EMF Client is a graphical desktop application written in Java. For testing, 
 2) Make sure Java 8 or higher is installed. If you're not sure if Java is installed on your computer or what version you have, follow [these instructions](https://www.java.com/en/download/help/version_manual.html) to locate the Java Control Panel. If you need to install Java, download it from https://java.com/en/download/windows_offline.jsp and follow the instructions in the installer program. You will need Administrator privileges to install Java.
 3) If you're using a screen reader (JAWS or NVDA), the Java Access Bridge must be enabled in Windows. Open the Control Panel (not Settings) and click on the option labeled Ease of Access. Select "Optimize visual display". Scroll to the bottom of the screen and find the checkbox Enable Java Access Bridge. Check the box and hit OK.
 4) Follow the [installation instructions for EPA users](https://cmascenter.org/emf/install/).
-5) After launching the EMF Client, you'll need to register as a new user. For more information on this process, see [Section 2.3](https://cmascenter.org/emf/install/guide/#register-as-a-new-user-and-log-in) of the EMF User's Guide.
+5) After launching the EMF Client, you'll need to register as a new user. For more information on this process, see [Section 2.3](https://cmascenter.org/emf/install/guide/#register-as-a-new-user-and-log-in) of the EMF User's Guide. ⚠️ TODO: create testing account with only core features enabled
 
 For details on accessibility controls in the EMF Client, including keyboard shortcuts, please see the [EMF Accessibility Controls](https://github.com/USEPA-OAQPS/emf/wiki/EMF-Accessibility-Controls) guide.
 
@@ -71,7 +71,7 @@ The core functions of the EMF Client (listed above) should be usable solely with
 
 ## EMF Client Startup
 
-TODO: list what should initially be read by the screen reader to help in troubleshooting, should be either the login window or the notice about an upgrade being available
+⚠️ TODO: list what should initially be read by the screen reader to help in troubleshooting, should be either the login window or the notice about an upgrade being available
 
 ## Manage Datasets
 
@@ -81,19 +81,29 @@ For this testing, we recommend viewing the dataset named "2011NEIv1_rwc_nonpoint
 
 Use the View button to open the Dataset Properties View window, which displays metadata about the dataset.
 
+⚠️ TODO: brief description of each tab in Dataset Properties View
+
+⚠️ TODO: walk through dataset import process, note differences in editing a dataset vs. viewing
+
 ## Manage Dataset Types
 
 From the Manage menu (Alt+M), select Dataset Types to open the Dataset Type Manager window. The Dataset Type Manager window lists all the dataset types defined in the EMF.
 
 Use the Filter Fields textbox to enter "Flat File 2010 Nonpoint" to restrict the list of dataset types. In the list of dataset types table, select the first row by checking the checkbox in the first column. Click the View button (Alt+V) to open the View Dataset Type window.
 
+⚠️ TODO: describe View Dataset Type window
+
 ## Manage Sectors
 
 From the Manage menu (Alt+M), select Sectors to open the Sector Manager window. The Sector Manager window lists all the sectors defined in the EMF.
 
+⚠️ TODO: add info about viewing and editing sectors 
+
 ## Manage My Profile
 
 From the Manage menu (Alt+M), select My Profile to open the Edit User window with your user information loaded.
+
+⚠️ TODO: add info about Edit User window
 
 ## Admin Options
 
