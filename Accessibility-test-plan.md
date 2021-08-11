@@ -71,7 +71,9 @@ The core functions of the EMF Client (listed above) should be usable solely with
 
 ## EMF Client Startup
 
-⚠️ TODO: list what should initially be read by the screen reader to help in troubleshooting, should be either the login window or the notice about an upgrade being available
+When the EMF Client first starts up, either the login window will be displayed or a notice about an available upgrade. For the login window, the screen reader should read the window's title "Login to EMF" followed by the version number, e.g. v3.9.1 - 06/07/2021. The first field of the login window is labeled EMF Username.
+
+The upgrade notice is a dialog with the title "Warning", and the screen reader should automatically read the text of the message "An updated version of the EMF client exists...". The dialog has two options, a Yes button and a No button.
 
 ## Manage Datasets
 
