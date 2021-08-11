@@ -79,9 +79,41 @@ The Dataset Manager window opens automatically when the EMF is launched and has 
 
 For this testing, we recommend viewing the dataset named "2011NEIv1_rwc_nonpoint_20130726". To find this dataset quickly, locate the text field labeled "Name Contains" and type in "2011NEIv1_rwc". Then use the pull-down menu labeled "Show Datasets of Type" to select All. The list of matching datasets will refresh and should show one dataset. Check the checkbox in the Select column to select the dataset for further actions.
 
-Use the View button to open the Dataset Properties View window, which displays metadata about the dataset.
+Use the View button to open the Dataset Properties View window, which displays metadata about the dataset. The Dataset Properties window is divided into 8 tabs, described below.
 
-⚠️ TODO: brief description of each tab in Dataset Properties View
+### Summary Tab
+
+The Summary tab displays high-level properties about the dataset and is divided into three panels. The top panel shows the dataset's name, a description, an optional project, the user who created the dataset, and the dataset type. The bottom left panel shows more optional properties for the dataset: the time period the dataset covers (start and end times), a temporal resolution for the dataset, the sector, region, and country. The bottom right panel shows the status of the dataset, when it was last modified, when it was last accessed, when it was created, the dataset's intended use, and the default version of the dataset.
+
+### Data Tab
+
+The Data tab provides access to the actual data stored for the dataset. Each version of the dataset is listed in a table. Select a version of the dataset and use the View button to view the raw data in the Data Viewer window.
+
+⚠️ TODO: describe Data Viewer window
+
+### Keywords
+
+The Keywords tab shows additional types of metadata not found on the Summary tab; this metadata is stored as keyword-value pairs. This tab has two panels. The top panel is a table listing keywords and values that apply to the dataset type. The bottom panel is a table listing keywords that are specific to this dataset.
+
+### Notes
+
+The Notes tab shows comments that users have made about the dataset and questions they may have. Each note is a row in the notes table. Select a note and use the View button to see all the details of the note.
+
+### Revisions
+
+The Revisions tab shows the revisions that have been made to the dataset's data. Each revision is a row in the revisions table. Select a revision and use the View button to see all the details of the revision.
+
+### History
+
+The History tab shows the export history for the dataset. Each export record is a row in the history table.
+
+### Sources
+
+The Sources tab shows where the data came from and where it is stored in the database. Each database table is a row in the table.
+
+### QA Tab
+
+The QA tab shows QA steps that have been run using the dataset. The EMF allows you to perform various types of analyses on a dataset or set of datasets. For example, you can summarize the data by different aspects such as geographic region like county or state, SCC code, pollutant, or facility ID. You can also compare or sum multiple datasets. Running an analysis like this is called a QA step. Select a QA step and use the View button to see the details of the QA step.
 
 ⚠️ TODO: walk through dataset import process, note differences in editing a dataset vs. viewing
 
