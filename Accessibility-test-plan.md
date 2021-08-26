@@ -127,7 +127,9 @@ From the Manage menu (Alt+M), select Dataset Types to open the Dataset Type Mana
 
 Use the Filter Fields textbox to enter "Flat File 2010 Nonpoint" to restrict the list of dataset types. In the list of dataset types table, select the first row by checking the checkbox in the first column. Click the View button (Alt+V) to open the View Dataset Type window.
 
-⚠️ TODO: describe View Dataset Type window
+The View Dataset Type window shows details about the selected dataset type, including the name, a description, who created the dataset type, and when the type was created and last modified. In the middle of the window is a table labeled File Format; this table lists the columns of the raw data for this dataset type.
+
+Below the File Format table is the Keywords table which lists keyword/value pairs for the dataset type. The last table in the window, QA Step Templates, lists QA steps that can be applied to datasets using this dataset type. To view the details of a QA Step Template, select the checkbox in the first column and then use the View button.
 
 ## Manage Sectors
 
