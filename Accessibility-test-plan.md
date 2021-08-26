@@ -119,8 +119,6 @@ The Sources tab shows where the data came from and where it is stored in the dat
 
 The QA tab shows QA steps that have been run using the dataset. The EMF allows you to perform various types of analyses on a dataset or set of datasets. For example, you can summarize the data by different aspects such as geographic region like county or state, SCC code, pollutant, or facility ID. You can also compare or sum multiple datasets. Running an analysis like this is called a QA step. Select a QA step and use the View button to see the details of the QA step.
 
-⚠️ TODO: walk through dataset import process, note differences in editing a dataset vs. viewing
-
 ## Manage Dataset Types
 
 From the Manage menu (Alt+M), select Dataset Types to open the Dataset Type Manager window. The Dataset Type Manager window lists all the dataset types defined in the EMF.
@@ -133,15 +131,11 @@ Below the File Format table is the Keywords table which lists keyword/value pair
 
 ## Manage Sectors
 
-From the Manage menu (Alt+M), select Sectors to open the Sector Manager window. The Sector Manager window lists all the sectors defined in the EMF.
-
-⚠️ TODO: add info about viewing and editing sectors 
+From the Manage menu (Alt+M), select Sectors to open the Sector Manager window. The Sector Manager window lists all the sectors defined in the EMF. To view the details of a sector, check the checkbox in the first column and use the View button to open the View Sector window.
 
 ## Manage My Profile
 
-From the Manage menu (Alt+M), select My Profile to open the Edit User window with your user information loaded.
-
-⚠️ TODO: add info about Edit User window
+From the Manage menu (Alt+M), select My Profile to open the Edit User window with your user information loaded. The Edit User window is divided into several panels. In the top left is the Profile panel where you can edit your name, affiliation, phone number, and email address. Below the Profile panel is the Login panel where you can change your password. The remaining options in the Edit User window are for customizing which features and dataset types are displayed in the EMF.
 
 ## Admin Options
 
