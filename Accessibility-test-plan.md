@@ -119,6 +119,10 @@ The Sources tab shows where the data came from and where it is stored in the dat
 
 The QA tab shows QA steps that have been run using the dataset. The EMF allows you to perform various types of analyses on a dataset or set of datasets. For example, you can summarize the data by different aspects such as geographic region like county or state, SCC code, pollutant, or facility ID. You can also compare or sum multiple datasets. Running an analysis like this is called a QA step. Select a QA step and use the View button to see the details of the QA step.
 
+### Buttons
+
+If using the Export button, set the folder to /data/oaqps_tmp/import_export to ensure that permissions are appropriate.
+
 ## Manage Dataset Types
 
 From the Manage menu (Alt+M), select Dataset Types to open the Dataset Type Manager window. The Dataset Type Manager window lists all the dataset types defined in the EMF.
