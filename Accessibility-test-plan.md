@@ -91,7 +91,9 @@ The Summary tab displays high-level properties about the dataset and is divided 
 
 The Data tab provides access to the actual data stored for the dataset. Each version of the dataset is listed in a table. Select a version of the dataset and use the View button to view the raw data in the Data Viewer window.
 
-⚠️ TODO: describe Data Viewer window
+The Data Viewer window uses a large table to show the data stored for the dataset. The columns are dynamic based on the dataset's type. For instance, a dataset may have a REGION_CD column which is the region code (identifies the state and county) for the data record.
+
+The Data Viewer window has controls near the top of the window for changing how the data records are sorted (Sort Order) and for matching particular records in the dataset (Row Filter). In the top right corner are controls for moving to different batches of records.
 
 ### Keywords
 
