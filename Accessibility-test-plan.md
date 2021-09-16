@@ -6,6 +6,7 @@
 - [Overview of EMF Core Functions and Accessibility Goals](#overview-of-emf-core-functions-and-accessibility-goals)
 - [EMF Client Startup](#emf-client-startup)
 - [Manage Datasets](#manage-datasets)
+- [Import and Edit a Dataset](#import-and-edit-a-dataset)
 - [Manage Dataset Types](#manage-dataset-types)
 - [Manage Sectors](#manage-sectors)
 - [Manage My Profile](#manage-my-profile)
@@ -124,6 +125,18 @@ The QA tab shows QA steps that have been run using the dataset. The EMF allows y
 To export the dataset as a text file, click the Export button in the bottom right corner of the Dataset Properties View window. In the Export window, check the checkbox labeled "Download files to local machine?". Select the Export button to start the export and download process. The Status window will show progress messages as the dataset is exported. Then the Downloads window will show the progress of the file download. To locate the file on your computer, select the "Go to Folder" button in the Downloads window to open a Windows Explorer window showing the downloaded file.
 
 If you don't select "Download files to local machine?", set the folder to /data/oaqps_tmp/import_export to ensure that permissions are appropriate.
+
+## Import and Edit a Dataset
+
+To test dataset editing, you can import your own dataset which you can safely make edits to. Start by downloading the raw data file [accessibility_testing_2011NEIv1_rwc_nonpoint.csv](https://cmascenter.org/emf/install/guide/accessibility_testing_2011NEIv1_rwc_nonpoint.csv).
+
+To create your new dataset, open the File menu, then select Import. For the Dataset Type, choose "Flat File 2010 Nonpoint". Click the Browse button (Alt+B) and switch to the Local tab. Browse to find the sample data file and click Upload (Alt+U) to upload the file to the EMF server. The status of the upload is shown at the bottom of the Browse window. Once the upload is complete, select OK to close the Browse window.
+
+Back in the Import Datasets window, select Import to begin the import process. Check the Status window for progress messages regarding the dataset import. Once the import is complete, you should see the status message "Completed import of accessibility_testing_2011NEIv1_rwc_nonpoint..."
+
+In the Dataset Manager window, locate your newly added dataset: in the "Name Contains" field, enter "accessibility" and make sure "Show Datasets of Type" is set to All. To edit the metadata associated with your dataset, check the checkbox in the Select column and select Edit Properties. The Dataset Properties Editor window is very similar to the Dataset Properties View window, using the same 8 tabs.
+
+To edit the data of your dataset, select the Edit Data button in the Dataset Manager window. In the Dataset Versions Editor window, select New Version to create a new, editable version of the dataset. In the "Create a new Version" dialog, enter a Name for the version, such as "testing", and set the Base Version to "Initial Version (0)". Select OK to create the new version. Back in the Dataset versions Editor window, select the new version by checking the checkbox in the Select column. Then select the Edit Data button to open the Data Editor window.
 
 ## Manage Dataset Types
 
