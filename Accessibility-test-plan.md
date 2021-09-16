@@ -119,9 +119,11 @@ The Sources tab shows where the data came from and where it is stored in the dat
 
 The QA tab shows QA steps that have been run using the dataset. The EMF allows you to perform various types of analyses on a dataset or set of datasets. For example, you can summarize the data by different aspects such as geographic region like county or state, SCC code, pollutant, or facility ID. You can also compare or sum multiple datasets. Running an analysis like this is called a QA step. Select a QA step and use the View button to see the details of the QA step.
 
-### Buttons
+### Export
 
-If using the Export button, set the folder to /data/oaqps_tmp/import_export to ensure that permissions are appropriate.
+To export the dataset as a text file, click the Export button in the bottom right corner of the Dataset Properties View window. In the Export window, check the checkbox labeled "Download files to local machine?". Select the Export button to start the export and download process. The Status window will show progress messages as the dataset is exported. Then the Downloads window will show the progress of the file download. To locate the file on your computer, select the "Go to Folder" button in the Downloads window to open a Windows Explorer window showing the downloaded file.
+
+If you don't select "Download files to local machine?", set the folder to /data/oaqps_tmp/import_export to ensure that permissions are appropriate.
 
 ## Manage Dataset Types
 
